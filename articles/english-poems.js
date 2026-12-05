@@ -99,7 +99,6 @@ with the announcer, for her coming's mention;
 Then, for years, our exchange was numbered,
 that's all I know, till the first chapter's conclusion;
 
-And the little me, impish, deadpan, for a ghazale,
 her horns through my heart; then, my isolation;
 
 Healer, rescuer, her role was;
@@ -109,7 +108,25 @@ This line of love, could be punctuated abrupt;
 no need, for it's completion!!!
 
 I, too, fell for a face;
-adores the unadored in nightly adoration`
+adores the unadored in nightly adoration`,
+
+`Your image now is too rare to come by
+Alas, I had drowned in my own shy
+
+Bubbles, wine, tavern and all the metaphors I have
+Of what use in this song of you & I
+
+; ; ; ; ; ; ; ; ; ; ; ; ; ; 
+; ; ; ; ; ; ; ; ; ; ; ; ; ; 
+
+Mahogany's burl & thy arched back
+& an aura of your rose-breathed sigh
+
+Your teeth pearls fixed in a red crystal
+I fancy thy hair where my flowers may lie
+
+On the brink of insanity; in-between 
+No pain hurts; no gains apply`
 
 ]
 
